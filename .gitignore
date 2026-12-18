@@ -1,0 +1,20 @@
+# Local SQLite database (contains real users and complaints)
+config/*.db
+config/*.sqlite
+config/*.sqlite3
+config/*.sql
+
+# User-uploaded evidence files
+uploads/*
+!uploads/.gitkeep
+
+# Local editor / OS files
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
